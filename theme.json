@@ -1,0 +1,18 @@
+{
+  "id": "keyword-tab-search",
+  "name": "Keyword Tab Search",
+  "description": "Use Tab instead of Space to activate a search engine keyword in the address bar",
+  "version": "1.0.0",
+  "updatedAt": "2026-12-08T09:04:58Z",
+  "author": "Koitoouav",
+  "homepage": "https://github.com/Koitoouav/zen-keyword-tab-search",
+  "scripts": {
+    "keyword-tab-search.uc.js": {
+      "name": "Keyword Tab Search",
+      "description": "Tab activates the matching engine; Space stays a normal space",
+      "include": ["chrome://browser/content/browser.xhtml"]
+    }
+  },
+  "tags": ["zen", "urlbar", "search"],
+  "fork": ["zen"]
+}
